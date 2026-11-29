@@ -9,12 +9,12 @@ public class SlaryCalculator{
     double aed = sc.nextDouble();
 
     // 1 AED = 25.26 INR
-    double inr = aed*25.26
+    double inr = aed*25.26;
 
   System.out.println("===Result==");
   System.out.println("Dubai Salary:" +aed+" AED");
   System.out.println("Salary in India:" +inr+ "Rupees");
-  System.out.println("Super Sailaja u will settle in Dubai!:);
+  System.out.println("Super Sailaja u will settle in Dubai!");
 
     sc.close();
   }
