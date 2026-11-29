@@ -1,4 +1,4 @@
-import java.util. Scannner;
+import java.util. Scanner;
 
 public class GradeCalculator{
   public static void main (String[]arsgs){
