@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class ToDoList{
   public static void main(String[] args) {
-    Scanner sc = new Scanner(System.in)
+    Scanner sc = new Scanner(System.in);
       System.out.println("==MY TO-DO LIST- Sailaja==");
     System.out.println("What is Today's First Plan");
     String s1 = sc.nextLine();
