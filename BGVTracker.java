@@ -9,7 +9,7 @@ public class BGVTracker {
         String name = sc.nextLine();
         
         System.out.println("BGV Status Enter Cheyandi (Completed / Pending / Failed):");
-        String status = sc.nextLine();
+        String status = sc.nextLine().trim();
         
         System.out.println("--- RESULT ---");
         System.out.println("Employee: " + name);
