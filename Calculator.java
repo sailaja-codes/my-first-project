@@ -11,7 +11,7 @@ public class Calculator{
     System.out.println("Substract: " +(num1-num2));
     System.out.println("Multiplication: " + (num1*num2));
     System.out.println("Divide: " + (num1/num2));
-    Sysytm.out.println("Calculation done!");
+    System.out.println("Calculation done!");
   
 sc.close();
   }
