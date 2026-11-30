@@ -6,7 +6,7 @@ public class TableGenerator{
     System.out.println("Enter any Number:");
     int num= sc.nextINT();
     System.out.println("----" +num+ "TABLE---");
-    For (int i=1;i<=10; i++){
+    for (int i=1;i<=10; i++){
       System. out.println(num + "X" +i+ "=" +(num*i));
     }
     System.out. prntln("Table Ready");
