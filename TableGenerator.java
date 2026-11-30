@@ -1,8 +1,8 @@
 import java.util.Scanner;
 public class TableGenerator{
   public static void main (String[] args){
-    System.out.println("Table Generator:");
     Scanner sc= new Scanner(System.in);
+    System.out.println("Table Generator:");
     System.out.println("Enter any Number:");
     int num= sc.nextINT();
     System.out.println("----" +num+ "TABLE---");
