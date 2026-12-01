@@ -1,0 +1,70 @@
+
+<html>
+    <head>
+        <title>My Calculator</title>
+        <style>
+            body{
+                background-color: #ffe6f0;
+                text-align: center;
+                font-family: Arial;
+            }
+            h2{
+                color: #ff0080;
+            }
+            input{
+                padding: 10px;
+                border:  2px solid #ff0080;
+                border-radius: 10px;
+                font-size:  16px;
+            }
+            button{
+                background-color: #ff0080;
+                color: white;
+                border: none;
+                padding: 10px 15px;
+                margin:  5px;
+                border-radius:  10px;
+                font-size:  16px;
+                cursor: pointer;
+            }
+            button:hover{
+                background-color: #99004d;
+            }
+            #result{
+                color: green
+            }
+        </style>
+        </head>
+        <body>
+            <h2>Sailaja Calculator</h2>
+            1st Nmuber : <input type ="number" id ="a"><br></br>
+            2nd Nmuber : <input type ="number" id ="b"><br></br>
+            <button onclick="add()">Add+</button>
+            <button onclick="sub()">Sub-</button>
+            <button onclick="mul()">Mul*</button>
+            <button onclick="div()">Div/</button>
+            <h3 id="result">Result :</h3>
+            <script>
+                function add(){
+                    let x = document.getElementById("a"). value;
+                    let y = document.getElementById("b"). value;
+                    document.getElementById("result"). innerHTML ="Result" +(Number(x) +Number(y));
+                }
+                function sub(){
+                    let x = document.getElementById("a"). value;
+                    let y= document.getElementById("b"). value;
+                    document.getElementById("result"). innerHTML = "Result" +(x-y);
+                }
+                function mul(){
+                    let x = document.getElementById("a"). value;
+                    let y= document.getElementById("b"). value;
+                    document.getElementById("result"). innerHTML = "Result" +(x *y);
+                }
+                function div(){
+                    let x = document.getElementById("a"). value;
+                    let y= document.getElementById("b"). value;
+                    document.getElementById("result"). innerHTML = "Result" +(x /y);
+                }
+            </script>
+        </body>
+</html>
