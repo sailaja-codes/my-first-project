@@ -1,0 +1,148 @@
+<html>
+    <head>
+        <title>Food Treasure 🍔</title>
+        <style>
+            body{
+                background-color: #fff5e6;
+                font-family: Arial;
+                text-align:  center;
+                margin: 0;
+            }
+            .header{
+                background-color: #ff4d00;
+                color: white;
+                padding: 20px;
+                font-size: 28px;
+                font-weight: bold;
+            }
+            .tagline{
+                font-size: 14px;
+                font-weight: normal;
+            }
+            .Container{
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+                padding: 20px;
+
+            }
+            .card{
+                background-color: white;
+                width: 200px;
+                border-radius: 15px;
+                padding: 15px;
+                box-shadow:  0 4px 8px #ccc;
+            }
+            .card h3{
+                margin: 10px 0 5px 0;
+            }
+            .price{
+                color: green;
+                font-weight: bold;
+                font-size: 18px;
+            }
+            button{
+                background-color: #ff4d00;
+                color: white;
+                border: none;
+                padding: 10px 15px;
+                border-radius: 10px;
+                font-size: 15px;
+                cursor: pointer;
+                margin-top: 10px;
+
+            }
+            button:hover{
+                background-color: #cc3d00;
+            }
+            #cart-box{
+                background: white;
+                margin: 20px;
+                padding: 20px;
+                border-radius: 15px;
+                box-shadow:  0 4px 8px #ccc;
+            }
+            #card-items{
+               text-align: left;
+               max-width: 400px;
+               margin: auto;
+            }
+            .order-btn{
+                background-color: green;
+                font-size: 18px;
+                padding: 12px 15px;
+            }
+            </style>
+        <body>
+            <div class="header">🍔 Food Treasure 🍕<br><span class="tagline">Hyderabad's best food - 30 min Delivery!</span></div>
+
+            <div class="= container">
+                <div class="card">
+                    <div style="font-size: 50px">🍗</div>
+                    <h3>Chicken Biryani</h3>
+                    <p> Spicy, Tasty, Hyderabad Special</p>
+                    <div class="price">220 rupees</div>
+                    <button onclick="addtocart('Chicken Biryani', 220)">Add to cart +</button>
+                </div>
+                <div class="card">
+                    <div style="font-size: 50px">🍕</div>
+                    <h3>Veg Pizza</h3>
+                    <p> Cheesy & Crispy</p>
+                    <div class="price">199 rupees</div>
+                    <button onclick="addtocart('Veg Pizza', 199)">Add to cart +</button>
+                </div>
+                <div class="card">
+                    <div style="font-size: 50px">🍔</div>
+                    <h3>Chicken Burger</h3>
+                    <p>Juicy & Tasty</p>
+                    <div class="price">120 rupees</div>
+                    <button onclick="addtocart('Chicken Burger', 120)">Add to cart +</button>
+                </div>
+                <div class="card">
+                    <div style="font-size: 50px">🥞</div>
+                    <h3>Masala Dosa</h3>
+                    <p>Crispy with chunty</p>
+                    <div class="price">80 rupees</div>
+                    <button onclick="addtocart('Masala Dosa', 80)">Add to cart +</button>
+                </div>
+                <div class="card">
+                    <div style="font-size: 50px">🍟</div>
+                    <h3>French fries</h3>
+                    <p>Hot & Spicy</p>
+                    <div class="price">140 rupees</div>
+                    <button onclick="addtocart('French Fries', 180)">Add to cart +</button>
+                </div>
+            </div>
+            <div id="cart-box">
+                <h2>🛴 your order</h2>
+                <div id="cart-items">cart is empty... Add something Tasty!</div>
+                <h3 id="total">Total: 0 rupees</h3>
+                <button class="order-btn" onclick="placeorder()">placeorder✅</button>
+                <h3 id="msg" style="color:green"></h3>
+            </div>
+            <script>
+                let total = 0;
+                let cartText = "";
+                function addtocart(name, price){
+                    cartText = cartText + name + "-" + price + " rupees <br>";
+                    total = total + price;
+                    document.getElementById("cart-items").innerHTML = cartText;
+                    document.getElementById("total").innerHTML = "Total:" + total + " rupees";
+                }
+                function placeorder(){
+                    if(total ==0){
+                        document.getElementById("msg"). innetHTML = "please add something first! 😋";
+                    }
+                    else{
+                        document.getElementById("msg"). innerHTML = "🤩 order placed! your food will arrive in 30 mins! thank you Sailaja!";
+                    }
+                    
+                }
+            </script>
+                
+            
+
+        </body>
+    </head>
+</html>
